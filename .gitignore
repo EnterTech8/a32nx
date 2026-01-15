@@ -7,5 +7,6 @@
 !/src/**
 !.gitignore
 !CODEOWNERS
+!CLAUDE.md
 .DS_Store
 /src/sound/.cache
